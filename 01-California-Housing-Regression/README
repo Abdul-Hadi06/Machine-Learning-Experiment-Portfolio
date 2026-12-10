@@ -1,0 +1,17 @@
+California Housing Regression
+
+This experiment implements a Linear Regression model to predict median house values using the California Housing dataset.
+
+Algorithm
+Linear Regression
+
+Dataset
+California Housing dataset from Scikit-learn.
+
+Evaluation Metrics
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- R² Score
+
+Execution
+Open `01_California_Housing_Regression.ipynb` in Jupyter Notebook and run the cells sequentially.
