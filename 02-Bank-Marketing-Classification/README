@@ -1,0 +1,23 @@
+Bank Marketing Classification
+
+This experiment compares Logistic Regression and Random Forest models to predict whether a customer subscribes to a bank term deposit.
+
+Dataset
+Bank Marketing dataset from the UCI Machine Learning Repository.
+
+Algorithms
+- Logistic Regression
+- Random Forest
+
+Evaluation Metrics
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- Confusion Matrix
+- ROC Curve
+- Precision-Recall Curve
+
+Execution
+Install `ucimlrepo`, open `02_Bank_Marketing_Classification.ipynb` and run the cells sequentially.
